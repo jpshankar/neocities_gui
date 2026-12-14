@@ -45,6 +45,27 @@ and they'll be downloaded:
 
 ![Downloading](screenshots/downloading.gif)
 
+## Upload
+
+Setting your API key and download directory allows this app to understand which files present in the latter have not already been uploaded to your site.
+
+You can see these files in the Upload tab, where you can toggle whether or not they'll be uploaded.
+
+![Upload toggling](screenshots/upload_toggling.gif)
+
+Clicking the Refresh button updates the app's understanding of the unuploaded files present in your download directory:
+
+![Refreshing](screenshots/refreshing.gif)
+
+When you're ready to upload your files, click on the upload button:
+
+![Upload button](screenshots/upload_button.png)
+
+and they'll be uploaded:
+
+![Uploaded files](screenshots/uploaded.png)
+
 # To Be Added
 
-- Upload
+- Deletion
+- Upload refresh button reflecting file deletion
