@@ -63,7 +63,7 @@ When you're ready to upload your files, click on the upload button:
 
 and they'll be uploaded:
 
-![Uploaded files](screenshots/uploaded.png)
+![Uploaded files](screenshots/uploaded_files.png)
 
 # To Be Added
 
