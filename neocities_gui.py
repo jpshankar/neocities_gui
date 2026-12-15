@@ -1066,6 +1066,8 @@ def update_upload_entries_with_local_files(local_files_by_site_dir: dict[Neociti
         local_file_parent_dir = find_parent_directory(neocities_directory = local_files_dir, neocities_site_directories_parents = directories_by_parent_paths)
         
         if not local_files_dir in site_upload_directory_entries.keys():
+            local_directory_name = local_files_dir.filename
+            
             upload_name = make_clickable_directory_name(directory_name_text = local_directory_name, directory_type = DirectoryType.UPLOAD, parent_directory = local_file_parent_dir, site_directory = site_directory, api_key = api_key, settings_config = settings_config, settings_file_path = settings_file_path)
     
             local_files_directory_entries = UploadDirectoryEntries(directories = [], files = list(local_files_by_site_dir[local_files_dir]), directory_name = upload_name, directory = local_files_dir, parent_directory = local_file_parent_dir)
